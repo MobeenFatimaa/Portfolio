@@ -62,7 +62,7 @@ cd Portfolio
 
 - Double-click `index.html`
 - Or use VS Code's **Live Server** extension.
-[![committers.top badge](https://user-badge.committers.top/pakistan_public/MobeenFatimaa.svg)](https://user-badge.committers.top/pakistan_public/MobeenFatimaa)
+
 ## Contact & Connect
 
 - **Portfolio:** [mobeenfatima.netlify.app](https://mobeenfatima.netlify.app)
